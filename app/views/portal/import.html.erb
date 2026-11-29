@@ -11,7 +11,7 @@
     </div>
 <% end %>
 
-<p>You can download a template import file, or create your own in the correct format:</p>
+<p>You can <a href="/import-template.csv">download a template import file</a>, or create your own in the correct format:</p>
 <ul>
     <li>The first row must be a header row containing at least the following headers: <code>crscode</code>, <code>visit_type</code> and optionally <code>date</code></li>
     <li>You can include other columns but these will be ignored by the importer</li>
@@ -23,5 +23,6 @@
         <li>Changed trains at this station</li>
         <li>Started or ended a journey at this station</li>
     </ol></li>
+    <li>Any lines that don't have a <code>visit_type</code> will be ignored</li>
     <li>You can include multiple visits for any station in the same file</li>
 </ul>
