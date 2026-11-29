@@ -20,7 +20,7 @@ Rails.application.routes.draw do
   post "/picop/stations/upload", to: "picop/stations#upload"
 
   namespace :picop do
-    resources :operators
+    resources :operators, param: :code
     resources :regions
     resources :stations
     resources :users
