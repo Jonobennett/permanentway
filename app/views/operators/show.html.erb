@@ -7,4 +7,12 @@
     <%= render partial: "application/progress_bar", locals: { visit_types: @operator.visits_breakdown } %>
 <% end %>
 
-<%= render "map", showunvisited: true %>
+<%= render "map", {
+    showunvisited: true,
+    bounds: {
+        minLat: @operator.minlat,
+        minLon: @operator.minlon,
+        maxLat: @operator.maxlat,
+        maxLon: @operator.maxlon
+    }
+} %>

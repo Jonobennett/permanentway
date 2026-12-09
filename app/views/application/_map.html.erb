@@ -32,5 +32,15 @@
     <% end %>
 
     layerControl.addOverlay(unvisited, "Unvisited");
+
+    <% if local_assigns[:bounds] %>
+        map.flyToBounds([
+            [<%= bounds[:minLat] %>, <%= bounds[:minLon] %>],
+            [<%= bounds[:maxLat] %>, <%= bounds[:maxLon] %>]
+        ],
+        {
+            padding: [9,9]
+        });
+    <% end %>
     
 </script>
